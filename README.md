@@ -1,3 +1,2 @@
 # Chat_App
-
-A basic chat app using sockets and with Python language.
+A basic chat application developed in Python using sockets.
